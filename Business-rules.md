@@ -1,1 +1,29 @@
 # Subjects / Assignments / Statements
+ Caution : Data will be kept for 5 years to contribute in research. "Deletion" considers user point of view, but doesn't mean data is deleted from database.
+
+## Subjects
+ - Allows you to create statements and assignments
+ - Upon deletion, all related statements and assignments will be deleted too
+
+## Statements
+### Creation
+ - A statement is created from a subject
+ - A new statement is also added to all assignments of the subject
+
+### Edition
+ - When editing a statement which is used by a sequence with results, a duplicate of the statement is created in database. All existing results using the statement will refer to the old one, and the duplicated one will be modified then linked to all sequences as an update.
+ - When editing a statement not linked to results yet, the statement is updated, and all sequences will use the updated version.
+
+### Deletion
+ - When a statement is deleted from a subject it will not appear in new assignments. However it will remain in the assignments it was previously put in. 
+ - A statement can not be deleted from an existing assignment.
+ 
+
+## Assignments
+### Creation
+ - An assignment is created from a subject
+ - A new assignment is filled with the statements of the subject from where he's created
+
+### Deletion
+ - Deleting an assignment also deletes the linked sequences
+ - Deleting an assignment only deletes linked statements that are deleted from the subject, and not linked to any other assignment
