@@ -15,7 +15,9 @@
  - When editing a statement not linked to results yet, the statement is updated, and all sequences will use the updated version.
 
 ### Deletion
- - When a statement is deleted from a subject it will not appear in new assignments. However it will remain in the assignments that have sequences with results for this statement. The sequences linked to this statement will be removed if they don't have result.
+ - When a statement is deleted from a subject it will not appear in new assignments.
+ - The sequences without results will be deleted from an assignment upon deletion of the linked statement.
+ - The sequences with results will not be deleted from an assignment upon deletion of the linked statement.
 
 ## Assignments
 ### Creation
