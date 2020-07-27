@@ -16,6 +16,7 @@
 
 ### Edition
  - When editing a statement which is used by a sequence with results, a duplicate of the statement is created in database. All existing results using the statement will refer to the old one, and the duplicated one will be modified then linked to all sequences as an update.
+ That new statement will also have its version value increased by one
  - When editing a statement not linked to results yet, the statement is updated, and all sequences will use the updated version.
 
 ### Deletion
