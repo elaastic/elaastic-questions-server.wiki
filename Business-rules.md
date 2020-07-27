@@ -4,6 +4,10 @@
 ## Subjects
  - Allows you to create statements and assignments
  - Upon deletion, all related statements and assignments will be deleted too
+ - Version of a subject is updated when a the next assignment created would be different than one of the current version subject : 
+     - When a statement is updated, while it has results on an assignment
+     - When a statement is deleted from the subject, while it has results on an assignment 
+
 
 ## Statements
 ### Creation
@@ -18,6 +22,7 @@
  - When a statement is deleted from a subject it will not appear in new assignments.
  - The sequences without results will be deleted from an assignment upon deletion of the linked statement.
  - The sequences with results will not be deleted from an assignment upon deletion of the linked statement.
+
 
 ## Assignments
 ### Creation
