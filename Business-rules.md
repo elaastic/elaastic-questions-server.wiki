@@ -29,6 +29,7 @@
 ### Creation
  - An assignment is created from a subject
  - A new assignment is filled with the statements of the subject from where he's created
+ - If an assignment has no sequences you cannot open the player associated
 
 ### Deletion
  - Deleting an assignment also deletes the linked sequences
