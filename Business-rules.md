@@ -23,6 +23,7 @@
  - When a statement is deleted from a subject it will not appear in new assignments.
  - The sequences without results will be deleted from an assignment upon deletion of the linked statement.
  - The sequences with results will not be deleted from an assignment upon deletion of the linked statement.
+ - If a statement is linked to the last sequence in an assignment, opened newly empty assignments will redirect to the subject management page upon refresh
 
 
 ## Assignments
