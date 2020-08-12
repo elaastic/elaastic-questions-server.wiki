@@ -2,12 +2,19 @@
  Caution : Data will be kept for 5 years to contribute in research. "Deletion" considers user point of view, but doesn't mean data is deleted from database.
 
 ## Subjects
+### Management
  - Allows you to create statements and assignments
  - Upon deletion, all related statements and assignments will be deleted too
  - Version of a subject is updated when a the next assignment created would be different than one of the current version subject : 
      - When a statement is updated, while it has results on an assignment
      - When a statement is deleted from the subject, while it has results on an assignment 
-
+### Sharing
+ - You can share a subject with other teachers
+ - You can not edit a subject shared with you
+ - If you delete a subject, it will disappear from shared subject list of other teachers
+### Import
+ - You can import a subject shared with you to have your own version of it, that you will be able to edit
+ - Imported subject will have the shared subject they came from marked as their parent
 
 ## Statements
 ### Creation
