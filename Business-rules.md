@@ -8,13 +8,16 @@
  - Version of a subject is updated when a the next assignment created would be different than one of the current version subject : 
      - When a statement is updated, while it has results on an assignment
      - When a statement is deleted from the subject, while it has results on an assignment 
+
 ### Sharing
  - You can share a subject with other teachers
  - You can not edit a subject shared with you
  - If you delete a subject, it will disappear from shared subject list of other teachers
+
 ### Import
  - You can import a subject shared with you to have your own version of it, that you will be able to edit
  - Imported subject will have the shared subject they came from marked as their parent
+ - You can import a statement from a shared subject into one of your subjects without importing the whole subject
 
 ## Statements
 ### Creation
@@ -32,6 +35,9 @@
  - The sequences with results will not be deleted from an assignment upon deletion of the linked statement.
  - If a statement is linked to the last sequence in an assignment, opened newly empty assignments will redirect to the subject management page upon refresh
 
+### Copy
+ - A statement cannot be copied into a subject shared with the user
+ - A statement can be copied to any of the user existing subject. It can be copied to the same subject(duplicate the statement) or another one
 
 ## Assignments
 ### Creation
